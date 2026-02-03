@@ -1,0 +1,6 @@
+The <head> section provides metadata such as the page title, character encoding,
+viewport settings, and links to stylesheets, which helps browsers render the page correctly.
+Alt text is important because it provides context when images fail to load, supports search engines,
+and improves overall usability—not just screen readers.
+An <h1> represents the semantic top-level heading of a page, while large text alone
+does not convey structure or meaning to browsers and assistive technologies.
